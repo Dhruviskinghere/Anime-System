@@ -276,6 +276,7 @@
                     <p>Episodes: ${anime.episodes}</p>
                     <p>Release Date: ${anime.aired.string}</p>
                     <a href="${anime.url}" target="_blank">More Info</a>
+                    <a href="https://animesuge.cz/" target="_blank" rel="noopener noreferrer">Watch on AnimeSuge</a>
                 `;
                 homeContainer.appendChild(card);
             });
